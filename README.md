@@ -49,4 +49,4 @@ Outside of programming, I compete in **national-level basketball** in Guatemala,
 
 Feel free to explore the repositories above — each includes its own documentation and setup instructions. Always open to learning, collaborating, and building technology with real-world impact.
 
-**Email(ab8356091@gmail.com)
+[ab8356091@gmail.com](mailto:ab8356091@gmail.com).
