@@ -13,14 +13,14 @@ I'm interested in the intersection of **cybersecurity, machine learning, and hum
 
 | Project | Description | Technologies | Status |
 |---|---|---|---|
-| 🎣 [**Phishing & SMS Scam Detector**](./phishing-detector) *(Flagship)* | ML system detecting phishing emails and SMS scams in Spanish, trained on data relevant to Guatemala/LatAm. Includes a web demo for non-technical users. | Python • scikit-learn • pandas • HTML/CSS/JS | 🚧 In Progress |
-| 🔐 [**Password Manager**](./password-manager) | Local password manager with PBKDF2 key derivation, AES encryption, and encrypted SQLite storage. | Python • cryptography • SQLite | 🚧 In Progress |
-| 📡 [**Port Scanner**](./port-scanner) | Multi-threaded scanner identifying open TCP ports and common services. | Python • socket | ⬜ Planned |
-| 🧾 [**File Integrity Verifier**](./file-integrity-verifier) | Detects unauthorized file modifications via cryptographic hashing. | Python • hashlib | ⬜ Planned |
-| 🔒 [**AES File Encryptor**](./aes-encryptor-decryptor) | CLI tool for encrypting/decrypting files with AES. | Python • cryptography | ⬜ Planned |
-| 🌐 [**Network Traffic Analyzer**](./network-traffic-analyzer) | Captures and analyzes packets to flag suspicious traffic patterns. | Python • Scapy • Wireshark | ⬜ Planned |
-| 🛡️ [**Mini Intrusion Detection System**](./mini-ids) | Rule-based IDS monitoring network activity for malicious behavior. | Python | ⬜ Planned |
-| 📢 [**Community Scam Alert Platform**](./community-alert-platform) | Web app for reporting phishing/scams, building shared threat intelligence for Spanish-speaking communities. | Flask • SQLite • HTML/CSS/JS | ⬜ Planned |
+| 🎣 [**Phishing & SMS Scam Detector**](https://github.com/AFBE10/phishing-detector) *(Flagship)* | ML system detecting phishing emails and SMS scams in Spanish, trained on data relevant to Guatemala/LatAm. Includes a web demo for non-technical users. | Python • scikit-learn • pandas • HTML/CSS/JS | 🚧 In Progress |
+| 🔐 [**Password Manager**](https://github.com/AFBE10/password-manager) | Local password manager with PBKDF2 key derivation, AES encryption, and encrypted SQLite storage. | Python • cryptography • SQLite | 🚧 In Progress |
+| 📡 [**Port Scanner**](https://github.com/AFBE10/port-scanner) | Multi-threaded scanner identifying open TCP ports and common services. | Python • socket | ⬜ Planned |
+| 🧾 [**File Integrity Verifier**](https://github.com/AFBE10/file-integrity-verifier) | Detects unauthorized file modifications via cryptographic hashing. | Python • hashlib | ⬜ Planned |
+| 🔒 [**AES File Encryptor**](https://github.com/AFBE10/aes-encryptor-decryptor) | CLI tool for encrypting/decrypting files with AES. | Python • cryptography | ⬜ Planned |
+| 🌐 [**Network Traffic Analyzer**](https://github.com/AFBE10/network-traffic-analyzer) | Captures and analyzes packets to flag suspicious traffic patterns. | Python • Scapy • Wireshark | ⬜ Planned |
+| 🛡️ [**Mini Intrusion Detection System**](https://github.com/AFBE10/mini-ids) | Rule-based IDS monitoring network activity for malicious behavior. | Python | ⬜ Planned |
+| 📢 [**Community Scam Alert Platform**](https://github.com/AFBE10/community-alert-platform) | Web app for reporting phishing/scams, building shared threat intelligence for Spanish-speaking communities. | Flask • SQLite • HTML/CSS/JS | ⬜ Planned |
 
 ---
 
@@ -30,8 +30,6 @@ I'm interested in the intersection of **cybersecurity, machine learning, and hum
 **Cybersecurity:** Cryptography · Network Security · Packet Analysis · File Integrity · Secure Software Development
 **Machine Learning:** scikit-learn · pandas · Feature Engineering · Text Classification · NLP Fundamentals
 **Tools:** Git · GitHub · SQLite · Linux · VS Code · Wireshark
-
----
 
 ---
 
